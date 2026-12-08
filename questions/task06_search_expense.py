@@ -39,3 +39,19 @@ expenses = [
 ]
 
 # Write your solution below
+
+# Meminta pengguna memasukkan kategori
+category_input = input("Masukkan kategori pengeluaran: ")
+
+# Membuat variabel untuk memeriksa apakah data ditemukan
+found = False
+
+# Mencari pengeluaran berdasarkan kategori
+for expense in expenses:
+    if expense["category"] == category_input:
+        print(f"{expense['category']} : Rp{expense['amount']}")
+        found = True
+
+# Jika kategori tidak ditemukan
+if found == False:
+    print("Expense not found.")

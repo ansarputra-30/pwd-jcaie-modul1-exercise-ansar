@@ -25,3 +25,14 @@ expenses = [
 ]
 
 # Write your solution below
+
+
+# Membuat variabel untuk menyimpan total pengeluaran
+total_expense = 0
+
+# Menghitung semua pengeluaran menggunakan perulangan
+for expense in expenses:
+    total_expense += expense["amount"]
+
+# Menampilkan total pengeluaran
+print(f"Total Expense: Rp{total_expense}")

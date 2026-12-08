@@ -24,3 +24,26 @@ Invalid category!
 """
 
 # Write your solution below
+
+
+# Meminta pengguna memasukkan kategori pengeluaran
+category = input("Masukkan kategori pengeluaran: ")
+
+# Mengecek apakah kategori yang dimasukkan valid
+if category == "Food and Beverage":
+    print("Category accepted.")
+
+elif category == "Transportation":
+    print("Category accepted.")
+
+elif category == "Payment and Installation":
+    print("Category accepted.")
+
+elif category == "Entertainment":
+    print("Category accepted.")
+
+elif category == "Others":
+    print("Category accepted.")
+
+else:
+    print("Invalid category!")

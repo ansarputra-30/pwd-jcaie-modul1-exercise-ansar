@@ -22,6 +22,7 @@ No  Category                  Amount
 3   Entertainment            100000
 """
 
+
 expenses = [
     {"category": "Food and Beverage", "amount": 50000},
     {"category": "Transportation", "amount": 20000},
@@ -29,3 +30,17 @@ expenses = [
 ]
 
 # Write your solution below
+
+
+# Menampilkan judul tabel
+print("No  Category                  Amount")
+
+# Membuat nomor urut
+nomor = 1
+
+# Menampilkan semua data pengeluaran
+for expense in expenses:
+    print(f"{nomor:<4}{expense['category']:<26}{expense['amount']}")
+
+    # Menambah nomor urut
+    nomor += 1
