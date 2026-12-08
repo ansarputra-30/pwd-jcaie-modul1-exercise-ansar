@@ -28,3 +28,16 @@ expenses = [
 ]
 
 # Write your solution below
+
+# Menyimpan data pengeluaran tertinggi
+highest_expense = expenses[0]
+
+# Memeriksa setiap data pengeluaran
+for expense in expenses:
+    if expense["amount"] > highest_expense["amount"]:
+        highest_expense = expense
+
+# Menampilkan hasil pengeluaran tertinggi
+print("Highest Expense")
+print("Category :", highest_expense["category"])
+print("Amount   : Rp" + str(highest_expense["amount"]))

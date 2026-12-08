@@ -29,3 +29,17 @@ expenses = [
 ]
 
 # Write your solution below
+
+
+# Menampilkan judul tabel
+print("No  Category                  Amount")
+
+# Membuat nomor urut
+nomor = 1
+
+# Menampilkan semua data pengeluaran
+for expense in expenses:
+    print(f"{nomor:<4}{expense['category']:<26}{expense['amount']}")
+
+    # Menambah nomor urut
+    nomor += 1

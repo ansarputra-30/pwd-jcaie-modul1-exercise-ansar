@@ -35,3 +35,15 @@ expenses = [
 ]
 
 # Write your solution below
+
+# Membuka file untuk menyimpan data
+with open("data/expenses.txt", "w", encoding="utf-8") as file:
+
+    # Mengulang setiap data pengeluaran
+    for expense in expenses:
+
+        # Menyimpan kategori dan jumlah pengeluaran
+        file.write(f"{expense['category']},{expense['amount']}\n")
+
+# Menampilkan pesan jika data berhasil disimpan
+print("Expenses successfully saved.")
