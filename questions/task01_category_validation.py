@@ -25,6 +25,7 @@ Invalid category!
 
 # Write your solution below
 
+
 # Meminta pengguna memasukkan kategori pengeluaran
 category = input("Masukkan kategori pengeluaran: ")
 

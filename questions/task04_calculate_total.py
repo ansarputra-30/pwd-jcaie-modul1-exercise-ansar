@@ -26,6 +26,7 @@ expenses = [
 
 # Write your solution below
 
+
 # Membuat variabel untuk menyimpan total pengeluaran
 total_expense = 0
 

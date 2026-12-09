@@ -22,6 +22,7 @@ No  Category                  Amount
 3   Entertainment            100000
 """
 
+
 expenses = [
     {"category": "Food and Beverage", "amount": 50000},
     {"category": "Transportation", "amount": 20000},

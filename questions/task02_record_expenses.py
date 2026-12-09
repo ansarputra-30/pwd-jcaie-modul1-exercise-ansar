@@ -25,6 +25,7 @@ expenses = [
 
 # Write your solution below
 
+
 # Membuat list kosong untuk menyimpan semua pengeluaran
 expenses = []
 
